@@ -1,7 +1,7 @@
 ```text
-lord mundy
+LORD MUNDY
 
-Architect · seven of london
+Architect · SEVEN OF LONDON
 real time market data systems, built to run unattended.
 
 > focus
