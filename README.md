@@ -1,7 +1,7 @@
 ```text
 lord mundy
 
-software engineer · seven of london
+architect · seven of london
 real time market data systems, built to run unattended.
 
 > focus
